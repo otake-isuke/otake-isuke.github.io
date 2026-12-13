@@ -38,6 +38,31 @@
         <div class="year" data-year="2026">
             <div class="month" data-month="12">
                 <div>
+                    <h3>2026年12月13日（日）</h3>
+                    <p class="article-card" data-tags="math">
+                        \[\iint \frac{f(x)\overline{f(y)}}{|x-y|^t}dxdy\quad (0 < t < 1)\]
+                        が非負になるのは、フーリエ変換すれば明らかなのだが、フーリエ変換を使わないで示すことはできるのだろうか？
+                        一応「フーリエ変換すれば明らか」の説明をしておくと、ある \(\gamma > 0\) が存在して
+                        \[\int_\R\int_\R \frac{f(x)\overline{f(y)}}{|x-y|^t}dxdy=\gamma \int_\R \frac{|\widehat{f}(x)|^2}{|x|^{1-t}}dx\geq 0\]
+                        となる. 途中の式変形をサボらず書くと、\(k_s(x)=|x|^{-s}\) とおくと,
+                        \[\begin{align*}
+                        LHS &= \int_\R (k_t*f)(y)\overline{f(y)} dy\\
+                        &= \int_\R \widehat{k_t*f}(x)\overline{\widehat{f}(x)} dx\\
+                        &= \int_\R \widehat{k_t}(x)|\widehat{f}(x)|^2 dx\\
+                        &= \gamma \int_\R k_{1-t}(x)|\widehat{f}(x)|^2dx=RHS
+                        \end{align*}\]
+                        となる. \(\F[k_t]=\gamma k_{1-t}\) はどこからって？ まあそれは認めてもらって...
+                    </p>
+                    <p class="article-card" data-tags="daily">
+                        AIの発展が著しいが、これから数学は（あと私の将来は）どうなっちゃうんだろう？
+                        最近は、人類社会がどうなってしまうのか、などという大げさなことさえ考えてしまう......
+                        ただ、少なくとも数学においては ─── 大変複雑な気持ちではあるのだが ─── AIの利用は制限するべきではないだろうと思う。数学を発展させることは社会のためになるのだと信じているので。
+                        <font color="#aaaaaa">
+                        あるいは、これは中二病チックな妄想の類なので薄い文字で言うのだが、このペースで発展させていってやっと届くかという高度な数学がなくては乗り越えられない壁に、いつか人類が直面することもあるかもしれないでしょ？
+                        </font>
+                    </p>
+                </div>
+                <div>
                     <h3>2026年12月10日（木）</h3>
                     <p class="article-card" data-tags="daily">
                         来週の講究ゼミの準備をしなくては......<br>
